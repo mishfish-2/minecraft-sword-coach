@@ -4,7 +4,7 @@
 
 > **Running a server?** We offer the model server side, to analyse your players, auto tier test them, show them how to improve, and more, for sword and other gamemodes too. For that, a commercial licence and a superior model, [contact us on Discord](https://discord.gg/CqFT4vXD8J). Other gamemode inquiries and AI requests are welcome there too.
 
-A Minecraft (26.1.2, Fabric) sword PvP coach that runs entirely on your computer:
+A Minecraft (1.21.11, Fabric) sword PvP coach that runs entirely on your computer:
 
 - **the mod** watches your sword fights from your own client and streams them to
 - **the Sword Coach server** on your PC, which reads which technique each of you used in every exchange (0.6 s),
