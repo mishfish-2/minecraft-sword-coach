@@ -1,4 +1,4 @@
-# Sword Coach
+# Sword Coach - downgrade to 1.21.11
 
 **[Website](https://minecraftcombatai.com/sword-coach.html) · [Discord](https://discord.gg/CqFT4vXD8J) · [Support us: get R1 Local](https://minecraftcombatai.com/r1.html)**
 
